@@ -1,12 +1,49 @@
-- 👋 Hi, I’m @ELYassine-dev
-- 👀 I’m interested in informatique
-- 🌱 I’m currently learning full stack developper
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+# 👋 Hi, I'm Yassine El Mansoury
 
-<!---
-ELYassine-dev/ELYassine-dev is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+💻 Full Stack Developer | Java & Spring Boot Enthusiast  
+🎓 Master's in Software Engineering & Information Systems  
+
+---
+
+## 👀 About Me
+I'm passionate about backend development and software architecture.  
+I enjoy building scalable applications using modern Java technologies.
+
+---
+
+## 🌱 Currently Learning
+- Spring Boot (Advanced)
+- Spring Security
+- Microservices Architecture
+- Angular
+- System Design & Clean Architecture
+
+---
+
+## 💞️ Looking to Collaborate On
+- Java / Spring Boot Projects
+- REST APIs
+- Microservices
+- Open Source Backend Projects
+
+---
+
+## 🛠 Tech Stack
+- Java 8+
+- Spring Boot
+- Spring Data JPA
+- Hibernate
+- MySQL
+- Angular
+- Git & GitHub
+
+---
+
+## 📫 How to Reach Me
+- LinkedIn: (add your link)
+- Email: (add your email)
+
+---
+
+## ⚡ Fun Fact
+I love turning complex backend problems into clean and maintainable solutions 🚀
