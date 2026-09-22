@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Yassine El Mansoury
 
-💻 Full Stack Developer | Java & Spring Boot Enthusiast  
+💻 Full Stack Developer | Java & Spring Boot/angular/RestApis  
 🎓 Master's in Software Engineering & Information Systems  
 
 ---
